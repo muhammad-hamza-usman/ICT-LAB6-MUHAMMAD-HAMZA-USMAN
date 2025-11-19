@@ -1,1 +1,1 @@
-Git is a version control system. GitHub is a hosting platform for git repositories."
+Git is a version control system. GitHub is a hosting platform for git repositories
